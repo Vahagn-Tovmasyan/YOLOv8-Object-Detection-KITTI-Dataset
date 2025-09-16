@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter/Colab
+.ipynb_checkpoints/
+*.ipynb
+
+# Data & models
+kitti_raw/
+kitti_yolo/
+kitti_yolov8_project/
+runs/
+*.pt
+*.onnx
+*.engine
+*.h5
+*.ckpt
+
+# Logs & temp
+logs/
+wandb/
+*.log
+*.tmp
+*.csv
